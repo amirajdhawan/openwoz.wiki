@@ -6,4 +6,4 @@ Welcome to the openwoz wiki!
 
 3. Feature List
 
-4. References
+4. [References](https://github.com/amirajdhawan/openwoz/wiki/References)
