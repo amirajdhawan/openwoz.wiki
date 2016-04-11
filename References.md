@@ -1,3 +1,3 @@
-1. [Code / Folder Structure used by npm](http://www.codemag.com/article/1407041)
+1. <a href="http://www.codemag.com/article/1407041" target="_blank">Code / Folder Structure used by npm</a>
 
 2. 
