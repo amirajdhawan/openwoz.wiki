@@ -1,6 +1,6 @@
 Welcome to the openwoz wiki!
 
-1. Installation
+1. [Installation](https://github.com/amirajdhawan/openwoz/wiki/Installation)
 
 2. Dependencies
 
